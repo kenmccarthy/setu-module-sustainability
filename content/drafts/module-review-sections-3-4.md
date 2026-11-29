@@ -1,6 +1,6 @@
 # DRAFT – Module ESD Integration Review: Sections 3 and 4
 
-*Drafted to follow the structure and tone of the existing Module Review sections (heading question, short introduction, Reflection with response options, prompts, approaches/important consideration, optional free text). For review by the ESD working group.*
+_Drafted to follow the structure and tone of the existing Module Review sections (heading question, short introduction, Reflection with response options, prompts, approaches/important consideration, optional free text). For review by the ESD working group._
 
 ---
 
@@ -20,7 +20,7 @@ This does not necessarily require new or additional assessments.
 
 **1. Assessment overview**
 
-*Complete the following for each assessment in the module.*
+_Complete the following for each assessment in the module._
 
 Assessment title: [Text]
 
@@ -37,18 +37,18 @@ Weighting (%): [Number]
 
 **Which sustainability competencies, where relevant, can students demonstrate through this assessment?**
 
-*Select relevant competencies, where applicable.*
+_Select relevant competencies, where applicable._
 
-| **Competency area** | **Sustainability competency** |
-|---|---|
-| Ways of Thinking (Head) | Systems thinking |
-| | Futures thinking |
-| | Critical thinking |
-| Ways of Doing (Hands) | Integrated problem-solving |
-| | Collaboration |
-| | Strategic action |
-| Ways of Being (Heart) | Normative and cultural understanding |
-| | Self-awareness |
+| **Competency area**     | **Sustainability competency**        |
+| ----------------------- | ------------------------------------ |
+| Ways of Thinking (Head) | Systems thinking                     |
+|                         | Futures thinking                     |
+|                         | Critical thinking                    |
+| Ways of Doing (Hands)   | Integrated problem-solving           |
+|                         | Collaboration                        |
+|                         | Strategic action                     |
+| Ways of Being (Heart)   | Normative and cultural understanding |
+|                         | Self-awareness                       |
 
 **Is the intended sustainability-related learning visible in the assessment brief and assessment criteria?**
 
@@ -61,7 +61,7 @@ Any proposed changes to this assessment?
 
 [Optional free text]
 
-*[+ Add another assessment]*
+_[+ Add another assessment]_
 
 **2. Overall, to what extent does the module's assessment provide appropriate opportunities for students to demonstrate the intended sustainability-related learning?**
 
@@ -69,7 +69,7 @@ Any proposed changes to this assessment?
 - [ ] There are opportunities to make sustainability-related learning more visible in assessment.
 - [ ] There are opportunities to strengthen alignment between assessment and intended learning.
 - [ ] Further exploration of the relevance of sustainability to the module's assessment is needed.
-- [ ] *Sustainability-related learning is not a direct focus of the module's assessment.*
+- [ ] _Sustainability-related learning is not a direct focus of the module's assessment._
 
 ### Approaches to consider
 
@@ -81,7 +81,7 @@ Any proposed changes to this assessment?
 - Assessment criteria that recognise critical evaluation, ethical reasoning or consideration of different perspectives.
 - Opportunities for student choice in the focus or context of the task.
 
-*These are illustrative approaches rather than prescribed assessment methods. Their relevance will depend on the discipline, intended learning outcomes, student workload and programme assessment strategy.*
+_These are illustrative approaches rather than prescribed assessment methods. Their relevance will depend on the discipline, intended learning outcomes, student workload and programme assessment strategy._
 
 ### Important consideration
 
